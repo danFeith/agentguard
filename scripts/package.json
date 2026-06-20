@@ -1,0 +1,16 @@
+{
+  "name": "agentguard-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "simulate": "ts-node simulate-agent.ts",
+    "simulate:demo": "ts-node simulate-agent.ts --scenario demo",
+    "simulate:stress": "ts-node simulate-agent.ts --scenario stress"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.2"
+  }
+}

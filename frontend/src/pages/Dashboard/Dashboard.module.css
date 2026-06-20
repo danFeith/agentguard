@@ -1,0 +1,334 @@
+.page {
+  padding: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.loading {
+  padding: 64px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* ── Header ─────────────────────────────────────────────────────────── */
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.4px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.headerMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.livePill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: var(--success-muted);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: 100px;
+  font-size: 12px;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.liveDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--success);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+/* ── Concept Banner ─────────────────────────────────────────────────── */
+
+.conceptBanner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--primary-muted);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  border-radius: var(--radius-lg);
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+.conceptBanner svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.conceptBanner strong {
+  color: var(--text-primary);
+}
+
+.conceptBanner em {
+  color: var(--primary);
+  font-style: normal;
+}
+
+/* ── Stats Grid ─────────────────────────────────────────────────────── */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.statCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.statIcon {
+  display: flex;
+  align-items: center;
+  opacity: 0.8;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.statSub {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.statLink {
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.statLink:hover { text-decoration: underline; }
+
+/* Card color variants */
+.card_primary .statIcon, .card_primary .statValue { color: var(--primary); }
+.card_success  .statIcon, .card_success  .statValue { color: var(--success); }
+.card_danger   .statIcon, .card_danger   .statValue { color: var(--danger); }
+.card_danger   .statLink  { color: var(--danger); }
+.card_warning  .statIcon, .card_warning  .statValue { color: var(--warning); }
+.card_warning  .statLink  { color: var(--warning); }
+.card_indigo   .statIcon, .card_indigo   .statValue { color: #818cf8; }
+.card_info     .statIcon, .card_info     .statValue { color: var(--info); }
+.card_amber    .statIcon, .card_amber    .statValue { color: #fbbf24; }
+.card_orange   .statIcon, .card_orange   .statValue { color: #fb923c; }
+
+/* ── Lower Section ──────────────────────────────────────────────────── */
+
+.lower {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 20px;
+}
+
+/* ── Card ───────────────────────────────────────────────────────────── */
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cardLink {
+  font-size: 12px;
+  color: var(--primary);
+  text-decoration: none;
+}
+.cardLink:hover { text-decoration: underline; }
+
+/* ── Event List ─────────────────────────────────────────────────────── */
+
+.eventList {
+  display: flex;
+  flex-direction: column;
+}
+
+.eventRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.eventRow:last-child { border-bottom: none; }
+
+.eventLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.eventRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.eventAction {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.eventRepo {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.eventTime {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.empty {
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* ── Agent List ─────────────────────────────────────────────────────── */
+
+.agentList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.agentRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.agentIcon {
+  font-size: 20px;
+}
+
+.agentId {
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+.agentType {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.agentPill {
+  margin-left: auto;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 100px;
+  background: var(--primary-muted);
+  color: var(--primary);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  letter-spacing: 0.5px;
+}
+
+/* ── Identity Note ──────────────────────────────────────────────────── */
+
+.identityNote {
+  display: flex;
+  gap: 10px;
+  margin: 16px;
+  padding: 14px;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.identityNote svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--primary);
+}
+
+.identityNote strong {
+  display: block;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.identityNote p {
+  line-height: 1.5;
+  color: var(--text-muted);
+}
